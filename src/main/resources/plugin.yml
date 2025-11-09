@@ -1,0 +1,13 @@
+name: FenixRcon
+version: 1.0.0
+main: me.fenix.rcon.FenixRcon
+api-version: 1.20
+author: Fenix
+commands:
+  rcon:
+    description: Включает или выключает просмотр консоли
+    usage: /rcon <on|off>
+    permission: fenixrcon.use
+permissions:
+  fenixrcon.use:
+    default: op
